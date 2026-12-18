@@ -1,5 +1,7 @@
 # allie-cat-corne
 
+[![Build](https://github.com/alliecatowo/allie-cat-corne/actions/workflows/build.yml/badge.svg)](https://github.com/alliecatowo/allie-cat-corne/actions/workflows/build.yml) [![Release](https://img.shields.io/github/v/release/alliecatowo/allie-cat-corne)](https://github.com/alliecatowo/allie-cat-corne/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 ZMK firmware for Allie's AliExpress Corne keyboard (Nice!Nano v2 × 2, non-standard PCB pinout, right-half Azoteq TPS43 touchpad).
 
 ## Status
@@ -100,3 +102,7 @@ See [`TOUCHPAD_HANDOFF.md`](TOUCHPAD_HANDOFF.md) for the full stacked-cause anal
 - [ ] Deep sleep (`CONFIG_ZMK_SLEEP=y`) + `BT_BAS=n` to stop macOS waking from battery notifications
 - [ ] Peripheral battery reporting (`CONFIG_ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING`)
 - [ ] Mouse-layer keybindings (`&mkp`, `&msc`, precision/scroll layer toggles)
+
+## License
+
+[MIT](LICENSE)
